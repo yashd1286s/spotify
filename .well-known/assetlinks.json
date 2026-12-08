@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.spotify_pink_seven.twa",
+      "sha256_cert_fingerprints": [
+        "39:6C:AF:FF:D8:01:D7:67:5B:19:0A:F1:82:5D:38:2D:3D:23:F2:83:CF:F9:AA:DC:11:E9:E4:02:54:D9:EF:9C"
+      ]
+    }
+  }
+]
